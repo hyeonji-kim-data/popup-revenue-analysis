@@ -5,8 +5,7 @@ Using 2,133 pop-up events, this project found that **revenue depended on product
 
 - **Tools:** Python (pandas, SciPy, statsmodels, matplotlib)
 - **Methods:** correlation, one- and two-way ANOVA, multiple regression, 95% confidence intervals
-- **Portfolio page:** [link]
-- **Tableau dashboard:** [link]
+- **Portfolio page:** [link](https://hyeonji-kim-data.github.io/popup.html))
 
 ---
 
@@ -20,7 +19,7 @@ As K-beauty pop-up stores become more common, choosing the right location has be
 
 ## 2. Data
 
-- **Source:** [Luxury Beauty Cosmetics Pop-Up Events KPI 2025](https://www.kaggle.com/datasets/pratyushpuri/luxury-beauty-cosmetics-popup-events-kpi-2025) (Kaggle). License: [check on Kaggle]
+- **Source:** [Luxury Beauty Cosmetics Pop-Up Events KPI 2025](https://www.kaggle.com/datasets/pratyushpuri/luxury-beauty-cosmetics-popup-events-kpi-2025) (Kaggle). 
 - **Size:** 2,133 events, 15 columns (2024–2025)
 - **Main columns:** brand, region, city, location type, event type, start and end dates, lease length (days), product name, price, average daily footfall, units sold, sell-through rate
 
