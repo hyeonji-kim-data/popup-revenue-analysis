@@ -1,2 +1,2 @@
 Download the raw dataset from Kaggle and place the CSV file here:
-KAGGLE_LINK
+https://www.kaggle.com/datasets/pratyushpuri/luxury-beauty-cosmetics-popup-events-kpi-2025
