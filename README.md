@@ -120,7 +120,7 @@ pip install -r requirements.txt
 # 1) Put PopUp_Events_KPI_2025.csv in data/raw/
 # 2) Run preprocessing.ipynb   -> data/popup_events_clean.csv
 # 3) Run the analysis          -> figures/*.png
-python popup_analysis_basic.py
+python popup_analysis.py
 ```
 
 ## Repository structure
@@ -128,7 +128,7 @@ python popup_analysis_basic.py
 ```
 ├── README.md
 ├── preprocessing.ipynb        # raw data -> data/popup_events_clean.csv
-├── popup_analysis_basic.py    # statistical tests and figures
+├── popup_analysis.py    # statistical tests and figures
 ├── requirements.txt
 ├── data/
 │   ├── raw/                   # Kaggle file goes here (not included)
